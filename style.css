@@ -1,0 +1,13 @@
+body{background-color:blue;}
+h1{color: blue;
+font-size: 40px;
+font-family: arial;}
+form{border: 4px;
+padding: 1px;}
+ol{color: black;}
+ul{color: black;}
+p{color: gold;}
+form{border-radius: 10px;}
+input[type="submit"]{background-color: darkorange;
+color: aliceblue;
+border-radius: 10px;}
